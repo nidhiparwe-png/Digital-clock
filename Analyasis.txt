@@ -1,0 +1,12 @@
+ Digital Clock Project – Analysis
+📌 1. Project Overview
+A Digital Clock displays time in a digital format using an embedded system (typically microcontroller-based). It shows hours, minutes, and seconds, and may include features like AM/PM, alarms, or date display.
+
+⚙️ 2. Project Objectives
+To design a real-time digital clock.
+
+To display current time on a 7-segment display or LCD.
+
+To understand timing functions using timers/counters.
+
+Optional: Add features like alarm, stopwatch, or temperature display.
